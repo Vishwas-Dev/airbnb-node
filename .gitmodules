@@ -7,3 +7,6 @@
 [submodule "NotificationService"]
 	path = NotificationService
 	url = https://github.com/Vishwas-Dev/NotificationService.git
+[submodule "AuthInGo"]
+	path = AuthInGo
+	url = https://github.com/Vishwas-Dev/AuthInGo.git
